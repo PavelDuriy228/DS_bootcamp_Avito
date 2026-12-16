@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 314" role="img" aria-labelledby="title description">
+  <title id="title">Архитектура решения Avito v1.5</title>
+  <desc id="description">Парсер извлекает фрагменты покупателя и нормализует суммы. LR, RuBERT и числовые признаки поступают в CatBoostRanker вместе с вариантом NONE. Ранжировщик возвращает исходный фрагмент или NONE.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#677892"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, 'Segoe UI', sans-serif; fill: #14253f; }
+      .label { font-size: 15px; font-weight: 650; }
+      .detail { font-size: 13px; fill: #485e7a; }
+      .flow { fill: none; stroke: #677892; stroke-width: 1.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1038" height="312" rx="18" fill="#f5f8fc" stroke="#d5e0ed"/>
+  <path class="flow" d="M 170 130 H 199"/>
+  <path class="flow" d="M 389 130 H 410 V 54 H 432"/>
+  <path class="flow" d="M 389 130 H 432"/>
+  <path class="flow" d="M 389 130 H 410 V 206 H 432"/>
+  <path class="flow" d="M 627 54 H 652 V 112 H 677"/>
+  <path class="flow" d="M 627 130 H 677"/>
+  <path class="flow" d="M 627 206 H 652 V 148 H 677"/>
+  <path class="flow" d="M 763 244 V 180"/>
+  <path class="flow" d="M 846 130 H 871"/>
+  <g stroke="#c9d8e9" fill="#ffffff">
+    <rect x="24" y="100" width="146" height="60" rx="10"/>
+    <rect x="200" y="83" width="189" height="94" rx="10"/>
+    <rect x="433" y="25" width="194" height="58" rx="10"/>
+    <rect x="433" y="101" width="194" height="58" rx="10"/>
+    <rect x="433" y="177" width="194" height="58" rx="10"/>
+    <rect x="692" y="245" width="140" height="42" rx="10"/>
+    <rect x="872" y="83" width="145" height="94" rx="10"/>
+  </g>
+  <rect x="678" y="81" width="168" height="98" rx="10" fill="#e3f1ff" stroke="#8eb9e8"/>
+  <g text-anchor="middle">
+    <text class="label" x="97" y="127">Диалог</text>
+    <text class="detail" x="97" y="145">Текст и роли</text>
+    <text class="label" x="294" y="111">Парсер покупателя</text>
+    <text class="detail" x="294" y="132">Фрагменты и позиции</text>
+    <text class="detail" x="294" y="153">Нормализация combined</text>
+    <text class="label" x="530" y="50">TF-IDF + LR</text>
+    <text class="detail" x="530" y="69">Оценка предложения</text>
+    <text class="label" x="530" y="126">RuBERT</text>
+    <text class="detail" x="530" y="145">Оценка и ранг</text>
+    <text class="label" x="530" y="202">Признаки суммы</text>
+    <text class="detail" x="530" y="221">Число, позиция, контекст</text>
+    <text class="label" x="762" y="112">CatBoostRanker</text>
+    <text class="detail" x="762" y="134">PairLogit</text>
+    <text class="detail" x="762" y="154">Ранжирование в диалоге</text>
+    <text class="label" x="762" y="272">Кандидат NONE</text>
+    <text class="label" x="945" y="114">answer.csv</text>
+    <text class="detail" x="945" y="135">Исходный фрагмент</text>
+    <text class="detail" x="945" y="154">или NONE</text>
+  </g>
+</svg>

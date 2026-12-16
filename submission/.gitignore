@@ -1,0 +1,12 @@
+*.zip
+*.log
+/.venv*/
+/data/
+/avito_v1_5_data/
+/avito_v1_5_model/
+/avito_v1_5_results/
+/train.csv
+/val.csv
+/test.csv
+.ipynb_checkpoints/
+__pycache__/
